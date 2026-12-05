@@ -1,0 +1,5 @@
+/* Layout and responsive styling are handled with Tailwind utility classes in index.html. */
+
+
+html { scroll-behavior: smooth; }
+body { font-family: "Open Sans", sans-serif; }
