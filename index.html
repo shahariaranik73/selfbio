@@ -16,26 +16,10 @@
     integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
     crossorigin="anonymous" referrerpolicy="no-referrer">
 
-  <!-- Tailwind CSS v4 browser build -->
+  <!-- Tailwind CSS  -->
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <style type="text/tailwindcss">
-    @theme {
-      --font-open: "Open Sans", sans-serif;
-      --color-brand: #FD6E0A;
-      --color-cream: #FFF8F3;
-      --color-ink: #181818;
-      --color-copy: #757575;
-    }
-  </style>
-  <style>
-    body {
-      font-family: "Open Sans", sans-serif;
-    }
 
-    html {
-      scroll-behavior: smooth;
-    }
-  </style>
+  
 </head>
 
 <body class="bg-white font-open text-[#474747] antialiased">
@@ -46,7 +30,7 @@
       class="mx-auto flex min-h-[104px] w-[min(1120px,calc(100%-48px))] items-center justify-between gap-7 max-sm:w-[calc(100%-32px)] max-sm:flex-col max-sm:items-center max-sm:py-5">
       <a href="#home"
         class="text-[42px] font-extrabold leading-none tracking-[-2px] text-ink no-underline max-sm:text-4xl">An<span
-          class="text-brand">i</span>k</a>
+          class="bg-linear-to-r from-[#FF9A3D] via-[#FD6E0A] to-[#C2410C] bg-clip-text text-transparent font-extrabold">i</span>k</a>
       <ul
         class="flex list-none flex-wrap items-center justify-end gap-x-9 gap-y-3 max-sm:justify-center max-sm:gap-x-5">
         <li><a href="#about"
@@ -56,8 +40,10 @@
         <li><a href="#resume"
             class="text-[15px] font-semibold text-[#474747] no-underline transition hover:text-brand">Resume</a></li>
         <li><a href="https://www.facebook.com/shahariaranik94" target="_blank" rel="noopener noreferrer"
-            class="inline-flex min-h-11 items-center justify-center rounded-md bg-brand px-5 py-2.5 text-sm font-bold text-white no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00]">Hire
+            class="inline-flex min-h-11 items-center justify-center rounded-md text-[#474747] px-5 py-2.5 text-sm font-bold no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00]">Hire
             Me</a></li>
+        <li><a href="projects.html" target="_blank" rel="noopener noreferrer"
+            class="inline-flex min-h-11 items-center justify-center text-bold rounded-md text-[#474747] px-5 py-2.5 text-smno-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00]">Projects</a></li>
       </ul>
     </nav>
 
@@ -65,7 +51,7 @@
 
    
   <section id="banner"
-    class="mx-auto flex h-auto min-h-[500px] w-full max-w-[1200px] items-center justify-between gap-14 px-8 py-10 max-lg:gap-7 max-md:min-h-0 max-md:flex-col-reverse max-md:gap-6 max-md:px-4 max-md:py-6 max-md:text-center">
+    class=" mx-auto flex h-auto min-h-125 w-full max-w-300 bg- items-center justify-between gap-14 px-8 py-10 max-lg:gap-7 max-md:min-h-0 max-md:flex-col-reverse max-md:gap-6 max-md:px-4 max-md:py-6 max-md:text-center">
   
     <div class="w-full max-w-[585px] flex-1 pb-8 max-md:pb-0">
   
@@ -74,8 +60,8 @@
       </p>
   
       <h1
-        class="mb-[18px] text-[clamp(44px,5.4vw,72px)] font-extrabold leading-[1.12] tracking-[-2.5px] text-ink max-md:text-[clamp(40px,11vw,56px)]">
-        Shahariar <span class="text-brand">Anik</span>
+        class="mb-4.5 bg-gradient-to-r from-[#FF9A3D] via-[#FD6E0A] to-[#C2410C] bg-clip-text text-transparent font-extrabold text-[clamp(44px,5.4vw,72px)]   leading-[1.12] tracking-[-2.5px] text-ink max-md:text-[clamp(40px,11vw,56px)]">
+        Shahariar Anik</span>
       </h1>
   
       <p class="mb-7 text-base leading-7 text-copy max-md:mx-auto max-md:text-[15px]">
@@ -86,10 +72,10 @@
   
       <div class="flex flex-wrap gap-3.5 max-md:justify-center max-sm:flex-col">
           <a href="#resume"
-            class="inline-flex min-h-13 items-center justify-center gap-2.5 rounded-md border-2 border-brand bg-brand px-6 py-3 font-bold text-white no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00]"><i
+            class="inline-flex min-h-13 items-center justify-center gap-2.5 rounded-md border border-red-600 text-[#fff8fd] px-6 py-3 font-bold  no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00] bg-[linear-gradient(120deg,#7F00FF,#E100FF,#396AFC,#2948FF,#FF0080)]"><i
               class="fa-solid fa-file-arrow-down"></i> View Resume</a>
           <a href="https://wa.me/8801864090920" target="_blank" rel="noopener noreferrer"
-            class="inline-flex h-auto items-center justify-center gap-2.5 rounded-md border-2 border-brand bg-transparent px-6 py-3 font-bold text-brand no-underline transition hover:-translate-y-0.5 hover:bg-brand hover:text-white"><i
+            class="inline-flex h-auto items-center justify-center gap-2.5 rounded-md border-2 px-6 py-3 font-bold text-[#fff8fd] no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00] hover:text-black bg-[linear-gradient(120deg,#7F00FF,#E100FF,#396AFC,#2948FF,#FF0080)]"><i
               class="fa-solid fa-phone"></i> Contact Me</a>
       </div>
   
