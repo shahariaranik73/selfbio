@@ -25,72 +25,86 @@
 <body class="bg-white font-open text-[#474747] antialiased">
   <!-- Header and Hero -->
   <header id="home"
-    class="overflow-hidden bg-cream bg-[url('../images/header_bg.png')] bg-no-repeat bg-right-bottom bg-[length:min(54vw,700px)_auto] max-md:bg-none">
+    class="overflow-hidden bg-[#FFF8F3] bg-[url('../images/header_bg.png')] bg-no-repeat bg-right-bottom bg-[length:min(54vw,700px)_auto] max-md:bg-none">
     <nav
-      class="mx-auto flex min-h-[104px] w-[min(1120px,calc(100%-48px))] items-center justify-between gap-7 max-sm:w-[calc(100%-32px)] max-sm:flex-col max-sm:items-center max-sm:py-5">
+      class="mx-auto flex  m-4  pl-9 pr-9 items-center justify-between gap-7 max-sm:w-[calc(100%-32px)] max-sm:flex-col max-sm:items-center max-sm:py-5">
       <a href="#home"
         class="text-[42px] font-extrabold leading-none tracking-[-2px] text-ink no-underline max-sm:text-4xl">An<span
           class="bg-linear-to-r from-[#FF9A3D] via-[#FD6E0A] to-[#C2410C] bg-clip-text text-transparent font-extrabold">i</span>k</a>
       <ul
         class="flex list-none flex-wrap items-center justify-end gap-x-9 gap-y-3 max-sm:justify-center max-sm:gap-x-5">
         <li><a href="#about"
-            class="text-[15px] font-semibold text-[#474747] no-underline transition hover:text-brand">About</a></li>
+            class="inline-flex min-h-11 items-center justify-center rounded-md text-[#474747] px-5 py-2.5 text-sm font-bold no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00]">About</a>
+          </li>
         <li><a href="#skills"
-            class="text-[15px] font-semibold text-[#474747] no-underline transition hover:text-brand">Skills</a></li>
+            class="inline-flex min-h-11 items-center justify-center rounded-md text-[#474747] px-5 py-2.5 text-sm font-bold no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00]">Skills</a>
+          </li>
+
         <li><a href="#resume"
-            class="text-[15px] font-semibold text-[#474747] no-underline transition hover:text-brand">Resume</a></li>
+            class="inline-flex min-h-11 items-center justify-center rounded-md text-[#474747] px-5 py-2.5 text-sm font-bold no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00]">Resume</a>
+          </li>
         <li><a href="https://www.facebook.com/shahariaranik94" target="_blank" rel="noopener noreferrer"
             class="inline-flex min-h-11 items-center justify-center rounded-md text-[#474747] px-5 py-2.5 text-sm font-bold no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00]">Hire
             Me</a></li>
         <li><a href="projects.html" target="_blank" rel="noopener noreferrer"
-            class="inline-flex min-h-11 items-center justify-center text-bold rounded-md text-[#474747] px-5 py-2.5 text-smno-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00]">Projects</a></li>
+            class="inline-flex min-h-11 items-center justify-center rounded-md text-[#474747] px-5 py-2.5 text-sm font-bold no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00]">Projects</a></li>
       </ul>
     </nav>
 
     <!-- banner -->
 
    
-  <section id="banner"
-    class=" mx-auto flex h-auto min-h-125 w-full max-w-300 bg- items-center justify-between gap-14 px-8 py-10 max-lg:gap-7 max-md:min-h-0 max-md:flex-col-reverse max-md:gap-6 max-md:px-4 max-md:py-6 max-md:text-center">
+  <section class="w-full overflow-hidden">
+    <div id="banner"
+      class="mx-auto flex w-full max-w-[1400px] -translate-x-6 items-center justify-between gap-14 px-8 py-10 max-lg:gap-7 max-md:translate-x-0 max-md:min-h-0 max-md:flex-col-reverse max-md:gap-6 max-md:px-4 max-md:py-6 max-md:text-center">
   
-    <div class="w-full max-w-[585px] flex-1 pb-8 max-md:pb-0">
+      <!-- Text Content -->
+      <div class="w-full max-w-[585px] flex-1 pb-8 max-md:pb-0">
   
-      <p class="mb-2.5 font-extrabold uppercase text-brand">
-        Hello, I'm
-      </p>
+        <p class="mb-2.5 font-extrabold uppercase text-brand">
+          Hello, I'm
+        </p>
   
-      <h1
-        class="mb-4.5 bg-gradient-to-r from-[#FF9A3D] via-[#FD6E0A] to-[#C2410C] bg-clip-text text-transparent font-extrabold text-[clamp(44px,5.4vw,72px)]   leading-[1.12] tracking-[-2.5px] text-ink max-md:text-[clamp(40px,11vw,56px)]">
-        Shahariar Anik</span>
-      </h1>
+        <h1
+          class="mb-4.5 bg-linear-to-r from-[#FF9A3D] via-[#FD6E0A] to-[#C2410C] bg-clip-text text-transparent font-extrabold text-[clamp(44px,5.4vw,72px)] leading-[1.12] tracking-[-2.5px] max-md:text-[clamp(40px,11vw,56px)]">
+          Shahariar Anik
+        </h1>
   
-      <p class="mb-7 text-base leading-7 text-copy max-md:mx-auto max-md:text-[15px]">
-        I’m a front-end developer who enjoys creating clean, responsive,
-        and easy-to-use websites. I turn ideas into useful digital
-        experiences with care and attention to detail.
-      </p>
+        <p class="mb-7 text-base leading-7 text-copy max-md:mx-auto max-md:text-[15px]">
+          I’m a front-end developer who enjoys creating clean, responsive,
+          and easy-to-use websites. I turn ideas into useful digital
+          experiences with care and attention to detail.
+        </p>
   
-      <div class="flex flex-wrap gap-3.5 max-md:justify-center max-sm:flex-col">
+        <!-- Buttons -->
+        <div class="flex flex-wrap gap-3.5 max-md:justify-center max-sm:flex-col">
+  
           <a href="#resume"
-            class="inline-flex min-h-13 items-center justify-center gap-2.5 rounded-md border border-red-600 text-[#fff8fd] px-6 py-3 font-bold  no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00] bg-[linear-gradient(120deg,#7F00FF,#E100FF,#396AFC,#2948FF,#FF0080)]"><i
-              class="fa-solid fa-file-arrow-down"></i> View Resume</a>
+            class="inline-flex min-h-13 items-center justify-center gap-2.5 rounded-md border-3 hover:border-red-600 bg-[linear-gradient(120deg,#7F00FF,#E100FF,#396AFC,#2948FF,#FF0080)] px-6 py-3 font-bold text-[#fff8fd] no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00]">
+            <i class="fa-solid fa-file-arrow-down"></i>
+            View Resume
+          </a>
+  
           <a href="https://wa.me/8801864090920" target="_blank" rel="noopener noreferrer"
-            class="inline-flex h-auto items-center justify-center gap-2.5 rounded-md border-2 px-6 py-3 font-bold text-[#fff8fd] no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00] hover:text-black bg-[linear-gradient(120deg,#7F00FF,#E100FF,#396AFC,#2948FF,#FF0080)]"><i
-              class="fa-solid fa-phone"></i> Contact Me</a>
+            class="inline-flex h-auto items-center justify-center gap-2.5 rounded-md border-2 bg-[linear-gradient(120deg,#7F00FF,#E100FF,#396AFC,#2948FF,#FF0080)] px-6 py-3 font-bold text-[#fff8fd] no-underline transition hover:-translate-y-0.5 hover:bg-[#e85f00] hover:text-black">
+            <i class="fa-solid fa-phone"></i>
+            Contact Me
+          </a>
+  
+        </div>
       </div>
   
-      <div class="mt-7 flex items-center gap-4 max-md:justify-center">
+      <!-- Profile Image -->
+      <div class="flex flex-1 items-end justify-end max-md:w-full max-md:justify-center">
+  
+        <img src="images/anik4.png" alt="Portrait of Shahariar Anik"
+          class="h-auto w-full max-w-[475px] object-contain md:translate-y-10 lg:translate-x-55" />
+  
       </div>
   
     </div>
-  
-    <div class="flex w-[43%] shrink-0 items-end justify-end max-md:w-full max-md:justify-center">
-  
-      <img src="images/anik4.png" alt="Portrait of Shahariar Anik" class="h-auto w-full max-w-[475px] object-contain md:translate-x-80 md:translate-y-10">
-  
-    </div>
-  
   </section>
+
   
 
   </header>
@@ -99,8 +113,8 @@
     <!-- About -->
     <section id="about"
       class="mx-auto w-[min(1120px,calc(100%-48px))] py-22 max-auto max-sm:w-[calc(100%-32px)]">
-      <div class="rounded-[14px] bg-cream px-16 py-14 text-center max-md:px-7 max-md:py-8">
-        <p class="mb-2.5 text-[13px] font-extrabold uppercase tracking-[2px] text-brand">A little about me
+      <div class="rounded-[14px] bg-[#FFF8F3] px-16 py-14 text-center max-md:px-7 max-md:py-8">
+        <p class="mb-2.5 text-[13px] font-extrabold uppercase tracking-[2px] ">A little about me
         </p>
         <h2 class="mb-4 text-[clamp(30px,4vw,40px)] font-bold leading-tight text-ink">
           About Me
@@ -231,7 +245,7 @@
   </main>
 
   <!-- Footer -->
-  <footer id="contact" class="mt-8 bg-cream py-[76px] pb-6 max-md:py-14">
+  <footer id="contact" class="mt-8 bg-[#FFF8F3] py-[76px] pb-6 max-md:py-14">
     <div
       class="mx-auto grid w-[min(1120px,calc(100%-48px))] grid-cols-2 gap-[70px] max-md:grid-cols-1 max-md:gap-10 max-sm:w-[calc(100%-32px)]">
       <div class="max-w-[470px] max-md:text-center">
@@ -248,7 +262,7 @@
               class="h-6 w-6 object-contain"></a>
         </div>
       </div>
-      <form class="grid gap-[15px]" action="mailto:hello@example.com" method="post" enctype="text/plain">
+      <form class="grid gap-[15px]" action="mailto:shahariaranik73@gmail.com" method="post" enctype="text/plain">
         <h2 class="mb-1 text-[26px] font-bold text-ink">Send a Message</h2>
         <label class="sr-only" for="name">Your name</label>
         <input id="name" type="text" name="name" placeholder="Your Name" required
