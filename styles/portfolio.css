@@ -7,5 +7,14 @@ body { font-family: "Open Sans", sans-serif; }
 html {
     scroll-behavior: smooth;
     
-    background-color: #b1e0e9;
+    /* background-color: #b1e0e9; */
+}
+
+.heroSection{
+    background-image: url("../images/header_bg.png");
+    overflow: hidden;
+        background-color: #FFF8F3;
+        background-repeat: no-repeat;
+        background-position: right bottom;
+        background-size: min(54vw, 700px) auto;
 }
