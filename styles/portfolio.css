@@ -1,20 +1,31 @@
 /* Layout and responsive styling are handled with Tailwind utility classes in index.html. */
 
 
-html { scroll-behavior: smooth; }
-body { font-family: "Open Sans", sans-serif; }
-
 html {
     scroll-behavior: smooth;
-    
-    /* background-color: #b1e0e9; */
+    font-family: "Merriweather", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
 }
 
-.heroSection{
+
+
+.heroSection {
     background-image: url("../images/header_bg.png");
     overflow: hidden;
-        background-color: #FFF8F3;
-        background-repeat: no-repeat;
-        background-position: right bottom;
-        background-size: min(54vw, 700px) auto;
+    background-color: #FFF8F3;
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: min(54vw, 700px) auto;
 }
+
+/* .merriweather {
+    font-family: "Merriweather", serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+} */
